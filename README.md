@@ -92,7 +92,7 @@ Other ESP32 variants may work, but ESP32-S3 is the main target.
 🟢 Actively developed
 
 If you find a bug, open an issue with your ESP32-S3 board, display, wiring, and a serial log if possible.
-
+If it doesnt work move the files inside the ST7735S folder to your project folder
 ## License
 
 MIT.
